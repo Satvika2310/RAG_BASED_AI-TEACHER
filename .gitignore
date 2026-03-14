@@ -1,0 +1,8 @@
+audios/
+videos/
+*.json
+*.joblib
+tempCodeRunnerFile.python
+prompt.txt
+response.txt
+*.pyc
